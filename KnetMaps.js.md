@@ -1,25 +1,25 @@
-The Network View component for KnetMiner, called **KnetMaps.js**, uses cytoscapeJS and jQuery instead of the Ondex Web (java applet) for visualizing the knowledge graphs. It is now up and running on all KnetMiner instances, using the following simple steps:
+The KnetMiner Network View, i.e., **KnetMaps**, uses cytoscapeJS and jQuery for visualizing the network graphs. It is now up and running on all KnetMiner instances using the following simple steps:
 
-1. Search the species-specific _knowledge network_ using any query terms (Use ? for example queries)
-2. Scroll down to the results (Gene View) and use check boxes to select one or more genes (do not click on a gene since this opens the old network viewer)
-3. Click on the “_View Network_” button underneath of the table which will launch KnetMaps.
+1. Search the species-specific instance/ _knowledge network_ using any query terms (e.g, using any of the example queries provided)
+2. Scroll down to the results (in the _Gene View_ tab) and select one or more genes or click a gene.
+3. Click on the “_View Network_” button underneath of the table which will open **KnetMaps** in the Network View tab. KnetMaps can then be maximized to full screen.
 
 **1. Search...**
 
-![Using Sample Queries](https://ondex.rothamsted.ac.uk/QTLNetMiner/New_Network_1.png)
+![Using Sample Queries](https://knetminer.rothamsted.ac.uk/knet_search1.png)
 
 **2. Select genes...**
 
-![Launch KNETviewer](https://ondex.rothamsted.ac.uk/QTLNetMiner/launch_KNETviewer_example.png)
+![Launch KnetMaps](https://knetminer.rothamsted.ac.uk/knet_search2.png)
 
-**3. View in new Network Viewer...**
+**3. View in KnetMaps...**
 
-![New Network Viewer](https://ondex.rothamsted.ac.uk/QTLNetMiner/NewNetworkViewer.png)
+![KnetMaps](https://knetminer.rothamsted.ac.uk/knet_search3.png)
 
 ### Features
-KnetMaps improves on the performance and rendering capabilities of the old Network View. Some of its features are detailed below to help new users get familiarised with it:
+KnetMaps improves on the performance and rendering capabilities of the old Java applet-based Ondex Web Network View. Some of its features are detailed below to help new users get familiarised with it:
 
-* **Concepts** (nodes) are displayed using different symbols and colours like in the old version (detailed in the Legend below the graph). **Relations** (edges) too use various colours depending on the type of concept, as in the old version.
+* **Concepts** (nodes) are displayed using different symbols and colours like in the old Java version (detailed in the Legend below the graph). **Relations** (edges) too use various colours depending on the type of concept, as in the old Java version.
 
 * **Touch gestures**: KnetMaps can also be used with tough devices. Touch gestures such as tap (click), hold, drag, etc. have been incorporated within KnetMaps to enable interactive exploration of network graphs.
 
@@ -35,14 +35,16 @@ KnetMaps improves on the performance and rendering capabilities of the old Netwo
 
 * **Update concept name**: There are also <b><i>eye</i></b> icons next to concept <i>synonyms</i> and <i>accessions</i> in the Item Info. table. Clicking on such an icon updates the concept label in the network graph with this new value. This is useful in case users want to use their preferred names (from the synonyms or accessions) for concepts.
 
-* There are handy **menus** on the top, right and bottom of KnetMaps. The top panel allows users to: 
-    1. Change the graph’s **Layout** using force-directed layout algorithms. Some of the useful layout options are the default (WebCola), CoSE, circular, Cose-Bilkent, Arbor, Grid and Concentric.
+* KnetMaps menubar: This allows users to: 
+    1. Change the graph’s **Layout** using force-directed layout algorithms. Some of the useful layout options are the default (CoSE), Force, Circular, Cose-Bilkent and Concentric.
     1. **Re-layout** the entire graph.
+    1. Open the sliding **Info box**.
     1. Export graph data (and visual attributes) as **JSON**.
     1. Export graph as a .png **Image**.
     1. Reset the graph viewport.
-    1. Make **labels** visible/resize on concepts and relations, via checkboxes.
+    1. Make **labels** visible on concepts, relations or both
+    1. Toggle label font size.
 
-* **Item Info.** panel: The panel on the right is to display relevant information related to the selected concept or relation. It automatically slides open if users right-click a concept or relation and select “Item Info” option. The panel is similar to the Item Info window in the old version and displays information such as concept/ relation Type, value, PID, relation label, relation source (from), relation target (to), _Annotations, Attributes_ (such as publication abstracts, title, authors, amino-acid sequence, TAX ID, etc.) and _Accessions_ (with links to TAIR, Ensembl, UniProtKB, PubMed, KEGG, IPRO, PFAM, etc., where relevant). User’s search query terms, where found, are _highlighted_ in this Item Info. panel.
+* **Info box**: The information panel on the right is to display relevant information related to the selected concept or relation. It automatically slides open if users right-click a concept or relation and select “Show Info” option. The Info box is similar to the Item Info window in the old version and displays information such as concept/ relation Type, value, PID, relation label, relation source (from), relation target (to), _Annotations, Attributes_ (such as publication abstracts, title, authors, amino-acid sequence, TAX ID, etc.) and _Accessions_ (with links to TAIR, Ensembl, UniProtKB, PubMed, KEGG, IPRO, PFAM, etc., where relevant). User’s search query terms, where found, are _highlighted_ in this Item Info. panel.
 
 * **Show Links**: Some concepts have a blur effect which denotes that they have hidden concepts connected to them. These can be displayed by right-clicking on a blurred concept and selecting “Show Links”. This displays the hidden neighbourhood for the selected concept.
